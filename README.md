@@ -4,7 +4,7 @@ An editorial personal homepage built with React, TypeScript, and TanStack Start.
 
 ## Getting started
 
-Requirements: Node.js 22.x and npm.
+Requirements: Node.js 22.12+ and npm.
 
 ```powershell
 npm install
