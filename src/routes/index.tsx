@@ -96,7 +96,7 @@ function Hero() {
           </a>
           <a
             className="button-link secondary"
-            href="https://adriaansportfolio.netlify.app/"
+            href="https://adriaansportfolio.vercel.app/"
             target="_blank"
             rel="noreferrer"
           >
@@ -186,7 +186,7 @@ const interests = [
     number: '01',
     title: 'Software',
     body: 'Programming, quality assurance, and the unglamorous details that make a product dependable.',
-    href: 'https://adriaansportfolio.netlify.app/',
+    href: 'https://adriaansportfolio.vercel.app/',
     label: 'Open engineering site',
   },
   {
